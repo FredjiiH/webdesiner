@@ -1,0 +1,17 @@
+﻿# Node and frontend artifacts
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Python virtual env
+.venv/
+
+# Environment files
+*.env
+orchestrator/data/knowledge.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
